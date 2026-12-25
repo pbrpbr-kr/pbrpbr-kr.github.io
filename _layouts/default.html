@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% seo %}
+  {% capture seo_tags %}{% seo %}{% endcapture %}{% if page.dek %}{% assign dek_safe = page.dek | escape %}{{ seo_tags | replace: '안녕하세요 피부를파브르입니다~!', dek_safe }}{% else %}{{ seo_tags }}{% endif %}
   {% feed_meta %}
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
