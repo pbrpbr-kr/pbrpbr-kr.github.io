@@ -3,7 +3,7 @@ layout: "post"
 title: "필러 맞고 피부가 하얗게 변했다면? 혈관 폐색 초기 증상"
 dek: "녹일 수 있는지보다 얼마나 빨리 알아채는지가 중요합니다"
 image: "/assets/img/posts/filler-occlusion/hero.jpg"
-image_alt: "크림색 종이 위로 가지처럼 갈라진 가는 붉은 실과 그 위에 놓인 투명한 젤 방울"
+image_alt: "짙은 남색 바탕 위로 가지처럼 갈라진 가는 붉은 실과 그 위에 놓인 투명한 젤 방울"
 image_caption: "필러 한 방울과 가는 혈관이 만나는 자리를 실로 비유했다 · AI 생성 이미지"
 date: "2026-12-02 08:08:18 +0900"
 categories:

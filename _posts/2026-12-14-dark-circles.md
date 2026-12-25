@@ -3,7 +3,7 @@ layout: "post"
 title: "잠을 자도 그대로인 다크서클, 원인이 뭘까?"
 dek: "색소인지, 혈관인지, 그림자인지부터 확인하셔야 합니다"
 image: "/assets/img/posts/dark-circles/hero.jpg"
-image_alt: "반투명한 유리 물체가 리넨 위에 보랏빛 초승달 모양 그림자를 드리운 정물"
+image_alt: "반투명한 보라색 곡면이 보랏빛 천 위에 초승달 모양 그림자를 드리운 정물"
 image_caption: "눈밑의 어둠은 한 가지 색이 아니다 · AI 생성 이미지"
 date: "2026-12-14 19:55:59 +0900"
 categories:

@@ -3,7 +3,7 @@ layout: "post"
 title: "얼굴 지방이식, 왜 절반은 사라질까?"
 dek: "내 지방이라도 새 혈관이 생겨야 살아남습니다"
 image: "/assets/img/posts/fat-grafting/hero.jpg"
-image_alt: "유리 접시에 담긴 연노랑 반투명 구슬들과 그 옆에 놓인 가는 유리관"
+image_alt: "유리 접시에 담긴 진한 노란색 반투명 구슬들과 그 옆에 놓인 가는 유리관"
 image_caption: "옮겨 심을 지방 알갱이를 떠올리게 하는 정물 · AI 생성 이미지"
 date: "2026-12-11 20:00:49 +0900"
 categories:
@@ -167,7 +167,7 @@ sources:
 
 ## 필러와 다르게 녹일 수가 없습니다
 
-![가지처럼 갈라지는 가는 혈관망과 그 근처에 떠 있는 작은 노란 방울을 그린 일러스트](/assets/img/posts/fat-grafting/vessel.jpg)
+![가지처럼 갈라지는 붉은 혈관망과 그 근처에 떠 있는 작은 노란 방울을 그린 일러스트](/assets/img/posts/fat-grafting/vessel.jpg)
 *피부 아래 작은 혈관은 생각보다 먼 곳과 이어져 있다 · AI 생성 이미지*
 
 내 조직이라 거부 반응은 없지만, 혈관이 막힐 위험은 필러와 똑같이 있습니다.

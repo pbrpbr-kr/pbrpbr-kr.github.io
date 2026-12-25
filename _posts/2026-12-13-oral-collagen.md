@@ -3,7 +3,7 @@ layout: "post"
 title: "먹는 콜라겐, 정말 피부 콜라겐이 될까?"
 dek: "주름보다는 보습을 조금 돕는 정도로 보시면 됩니다"
 image: "/assets/img/posts/oral-collagen/hero.jpg"
-image_alt: "물 한 잔과 옅은 금빛 가루가 담긴 흰 그릇, 시트러스 조각이 놓인 정물"
+image_alt: "물 한 잔과 금빛 조각이 담긴 흰 그릇, 오렌지와 레몬, 라임 조각이 놓인 정물"
 image_caption: "바르던 성분을 먹는 시대, 그 한가운데에 콜라겐이 있다 · AI 생성 이미지"
 date: "2026-12-13 10:06:07 +0900"
 categories:
@@ -130,7 +130,7 @@ sources:
 
 ## 먹은 콜라겐은 잘게 쪼개집니다
 
-![길게 꼬인 밧줄이 짧은 구슬 조각으로 풀려 흘러가는 모습의 일러스트](/assets/img/posts/oral-collagen/pathway.jpg)
+![길게 땋은 붉은 끈이 풀리며 짧은 구슬 조각으로 나뉘어 흩어지는 모습](/assets/img/posts/oral-collagen/pathway.jpg)
 *먹은 콜라겐은 짧은 조각으로 잘게 나뉘어 흡수된다 · AI 생성 이미지*
 
 콜라겐도 단백질입니다. 고기를 먹으면 소화되는 것처럼 콜라겐도 위와 장에서 아미노산이나 아주 짧은 펩타이드로 잘려서 흡수됩니다.

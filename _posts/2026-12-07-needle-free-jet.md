@@ -3,7 +3,7 @@ layout: "post"
 title: "바늘 없는 스킨부스터, 덜 아픈 만큼 효과도 같을까?"
 dek: "덜 아픈 건 맞지만 들어간 양은 다를 수 있습니다"
 image: "/assets/img/posts/needle-free-jet/hero.jpg"
-image_alt: "옅은 돌 위 가느다란 금속 노즐에서 아주 가는 투명한 물줄기가 곧게 뿜어져 나와 공중에 멈춰 있는 정물"
+image_alt: "돌 옆 가느다란 금속 노즐에서 아주 가는 물줄기가 곧게 뿜어져 나오는 모습"
 image_caption: "바늘 대신 가는 물줄기, 피부 속에서는 어디까지 갈까 · AI 생성 이미지"
 date: "2026-12-07 09:39:35 +0900"
 categories:
@@ -111,7 +111,7 @@ sources:
 
 ## 이런 분들께 맞습니다
 
-![옅은 리넨 위에 가느다란 유리 주사기 몸통과 작고 둥근 흰 노즐 기구가 서로 떨어져 놓여 있다](/assets/img/posts/needle-free-jet/choice.jpg)
+![짙은 초록 천 위에 가느다란 유리 주사기 몸통과 금속 노즐 기구가 서로 떨어져 놓여 있다](/assets/img/posts/needle-free-jet/choice.jpg)
 *무엇을 어느 층에 넣느냐에 따라 맞는 도구가 달라진다 · AI 생성 이미지*
 
 주사 공포가 심해서 시술을 계속 미뤄오신 분, 얼굴 전체에 얕게 넣는 스킨부스터가 목적인 분이라면 고려해볼 만합니다.

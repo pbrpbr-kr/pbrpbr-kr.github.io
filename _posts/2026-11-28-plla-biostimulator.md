@@ -3,7 +3,7 @@ layout: "post"
 title: "스컬트라 같은 콜라겐 주사, 왜 몇 달을 기다려야 할까?"
 dek: "채우는 주사가 아니라 내 몸의 반응을 이용하는 주사입니다"
 image: "/assets/img/posts/plla-biostimulator/hero.jpg"
-image_alt: "흰 미세 분말이 담긴 도자기 접시와 물이 든 유리병, 주변에 흩어진 크림색 실"
+image_alt: "흰 분말이 담긴 파란 도자기 접시와 물이 든 유리병, 그 옆의 가는 실"
 image_caption: "채우는 대신, 몸이 스스로 채우게 만드는 주사 · AI 생성 이미지"
 date: "2026-11-28 08:55:22 +0900"
 categories:
@@ -133,7 +133,7 @@ sources:
 
 ## 일부러 작은 염증을 만듭니다
 
-![느슨한 섬유 그물 사이의 작은 구슬을 새 실이 감싸기 시작하는 일러스트](/assets/img/posts/plla-biostimulator/weave.jpg)
+![푸른 섬유 그물 사이의 작은 구슬을 노란 실이 감싸기 시작하는 모습](/assets/img/posts/plla-biostimulator/weave.jpg)
 *입자 주변으로 콜라겐이 조금씩 쌓인다 · AI 생성 이미지*
 
 PLLA는 녹는 수술실에도 쓰이는, 몸에서 천천히 분해되는 성분입니다. 이걸 아주 작은 입자로 만들어서 물에 풀어 주사합니다.

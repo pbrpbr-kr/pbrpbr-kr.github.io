@@ -3,7 +3,7 @@ layout: "post"
 title: "겨울마다 얼굴이 빨개진다면, 단순 홍조일까 주사일까?"
 dek: "몇 분이 아니라 몇 시간 붉다면 진료를 받아보세요"
 image: "/assets/img/posts/rosacea-laser/hero.jpg"
-image_alt: "왼쪽은 성에 낀 차가운 유리, 오른쪽은 따뜻한 분홍빛이 번지는 창유리"
+image_alt: "왼쪽은 푸른 성에가 끼고 오른쪽은 붉은빛과 물방울이 맺힌 창유리"
 image_caption: "찬 공기와 따뜻한 실내 사이, 피부 속 가는 혈관도 오므라들었다 넓어지기를 반복한다 · AI 생성 이미지"
 date: "2026-12-04 12:57:28 +0900"
 categories:
@@ -139,7 +139,7 @@ sources:
 
 ## 왜 붉은 채로 남게 될까요?
 
-![옅은 살구색 층 단면 속을 가로지르는 가는 붉은 실핏줄 그물과 그중 조금 넓어진 몇 가닥](/assets/img/posts/rosacea-laser/vessels.jpg)
+![주황색 층 단면 속을 가로지르는 붉은 실핏줄 그물](/assets/img/posts/rosacea-laser/vessels.jpg)
 *늘어난 채 돌아오지 못한 진피의 가는 혈관이 붉은 기와 실핏줄로 비친다 · AI 생성 이미지*
 
 추운 곳에서는 혈관이 오므라들었다가, 따뜻한 곳에 오면 한꺼번에 넓어집니다. 여기까지는 누구나 똑같습니다.
@@ -150,7 +150,7 @@ sources:
 
 ## 증상에 따라 치료가 다릅니다
 
-![린넨 위 작은 황동 저울 한쪽에는 노란빛 유리구슬, 다른 쪽에는 흰 크림이 담긴 작은 접시](/assets/img/posts/rosacea-laser/balance.jpg)
+![파란 천 위 황동 저울 한쪽에는 노란 유리구슬, 다른 쪽에는 흰 크림이 담긴 작은 접시](/assets/img/posts/rosacea-laser/balance.jpg)
 *빛은 혈관을, 바르는 약은 염증을 맡는 역할 분담 · AI 생성 이미지*
 
 | 주된 증상 | 먼저 생각하는 치료 |

@@ -3,7 +3,7 @@ layout: "post"
 title: "20대 리프팅, 미리 받으면 정말 덜 늙을까?"
 dek: "예방 효과가 가장 잘 입증된 건 장비가 아닙니다"
 image: "/assets/img/posts/prejuvenation/hero.jpg"
-image_alt: "크림색 리넨 위에 놓인 작은 화분 속 새싹과 놋쇠 모래시계"
+image_alt: "파란 천 위에 놓인 작은 화분 속 새싹과 모래시계"
 image_caption: "아직 오지 않은 시간을 미리 관리하려는 마음 · AI 생성 이미지"
 date: "2026-11-20 08:56:21 +0900"
 categories:
@@ -130,7 +130,7 @@ sources:
 
 즉, 조일 게 없는 피부에서는 얻을 수 있는 것도 적은 거죠.
 
-![세이지색 책상 위의 빈 노트와 돋보기, 만년필, 흩어진 마른 잎](/assets/img/posts/prejuvenation/notes.jpg)
+![짙은 초록 책상 위의 빈 노트와 돋보기, 만년필, 흩어진 마른 잎](/assets/img/posts/prejuvenation/notes.jpg)
 *예방이라는 말 앞에서 근거를 들여다볼 때 · AI 생성 이미지*
 
 ## 20대라면 이렇게 하시면 됩니다

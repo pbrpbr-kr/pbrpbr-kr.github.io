@@ -3,7 +3,7 @@ layout: "post"
 title: "이중턱 주사, 볼살에도 맞아도 될까?"
 dek: "허가받은 곳은 턱밑이고, 볼은 이야기가 다릅니다"
 image: "/assets/img/posts/double-chin/hero.jpg"
-image_alt: "얕은 도자기 접시의 크림색 거품 위로 떨어지는 옅은 금빛 물방울과 마른 세이지 잎"
+image_alt: "파란 도자기 그릇의 청록색 거품 위로 떨어지는 금빛 물방울과 마른 꽃"
 image_caption: "기름을 풀어내는 담즙산에서 출발한 주사 · AI 생성 이미지"
 date: "2026-12-09 08:11:04 +0900"
 categories:
@@ -121,7 +121,7 @@ sources:
 
 ## 지방만 녹이는 게 아닙니다
 
-![옅은 노란 구슬 덩어리 한쪽이 맑은 액체에 닿아 거품으로 풀어지는 모습의 일러스트](/assets/img/posts/double-chin/mechanism.jpg)
+![노란 구슬 덩어리 한쪽이 맑은 액체에 닿아 거품으로 풀어지는 모습의 일러스트](/assets/img/posts/double-chin/mechanism.jpg)
 *세포막을 녹이는 세제 같은 작용을 비유한 그림 · AI 생성 이미지*
 
 데옥시콜산은 원래 담즙에 들어 있는 성분입니다. 기름을 푸는 세제 같은 역할을 하는데, 주사하면 세포를 감싸고 있는 막을 녹입니다.
@@ -142,7 +142,7 @@ sources:
 
 ## 볼은 왜 위험할까요?
 
-![얇은 피부, 지방, 근육층과 그 사이를 지나는 가는 실 모양 구조를 표현한 단면 일러스트](/assets/img/posts/double-chin/layers.jpg)
+![얇은 피부, 노란 지방, 붉은 근육층과 그 사이를 지나는 가는 실 모양 구조를 표현한 단면 일러스트](/assets/img/posts/double-chin/layers.jpg)
 *얇은 지방층 바로 아래로 근육과 신경이 지나가는 층 · AI 생성 이미지*
 
 턱밑은 지방이 두툼하게 모여 있고 신경의 위치도 잘 알려져 있습니다.
