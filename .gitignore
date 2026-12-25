@@ -6,3 +6,4 @@ pipeline/runs/
 __pycache__/
 .DS_Store
 _site/
+pipeline/notes/

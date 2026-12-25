@@ -80,3 +80,5 @@ details.sources summary { cursor: pointer; }
   .post-list li.has-thumb { grid-template-columns: 1fr; }
   .post-list li.has-thumb .thumb { order: 0; }
 }
+.content table{border-collapse:collapse;width:100%;margin:1.5rem 0;font-size:.95rem}
+.content th,.content td{border:1px solid rgba(128,128,128,.35);padding:.6rem;text-align:left;vertical-align:top}

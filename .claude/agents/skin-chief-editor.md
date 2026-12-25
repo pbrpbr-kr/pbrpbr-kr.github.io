@@ -36,7 +36,7 @@ model: opus
 ```json
 {
   "selected": 2,
-  "title_idea": "가제",
+  "title_idea": "가제(검색할 만한 질문형, 비유 제목 금지)",
   "angle": "기사 방향 1~2문장",
   "reason": "왜 이 주제인지 2~3문장",
   "scores": [

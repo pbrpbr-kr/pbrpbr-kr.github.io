@@ -18,21 +18,5 @@ layout: default
 
   <div class="content">{{ content }}</div>
 
-  {% if page.trust_note %}
-  <section class="trust trust-{{ lv }}">
-    <h2>이 이야기, 얼마나 믿을 만할까</h2>
-    <p>{{ page.trust_note }}</p>
-  </section>
-  {% endif %}
-
-  <details class="sources">
-    <summary>참고한 자료 {{ page.sources | size }}건</summary>
-    <ol>
-      {% for s in page.sources %}
-      <li><a href="{{ s.url }}" rel="nofollow noopener" target="_blank">{{ s.title }}</a>{% if s.publisher %} · {{ s.publisher }}{% endif %}</li>
-      {% endfor %}
-    </ol>
-  </details>
-
   {% include disclaimer.html %}
 </article>
