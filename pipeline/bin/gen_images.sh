@@ -3,25 +3,36 @@
 # assets/img/posts/<slug>/<id>.jpg 로 저장한다.
 # 사용: gen_images.sh <work_dir> <slug>
 #   images.json: [{"id":"hero","prompt":"영문 장면 묘사","alt":"대체 텍스트","caption":"캡션"}, ...]
+#   - 그림체: "kind"가 photo면 사진·인물 계열, 없거나 diagram이면 도식 계열(hero는 기본 photo).
+#     그림체는 pipeline/image_styles.json에서 글마다 돌아가며 자동으로 고른다. "style"로 직접 지정할 수도 있다.
 #   - id "hero"는 제목 아래 대표 이미지, 나머지는 본문의 [[img:<id>]] 자리에 들어간다.
 set -uo pipefail
 WORK="$(cd "$1" && pwd)"; SLUG="$2"
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 CODEX="$(command -v codex || echo "$HOME/.local/bin/codex")"
-OUTDIR="$ROOT/assets/img/posts/$SLUG"
+OUTDIR="${IMG_OUT:-$ROOT/assets/img/posts}/$SLUG"
 RAW="$WORK/img_raw"
 mkdir -p "$OUTDIR" "$RAW"
 
-LIST=$(/usr/bin/python3 - "$WORK/images.json" <<'PY'
+LIST=$(/usr/bin/python3 - "$WORK/images.json" "$ROOT" "$SLUG" <<'PY'
 import json, sys
+from pathlib import Path
+root, slug = Path(sys.argv[2]), sys.argv[3]
+styles = json.load(open(root / "pipeline/image_styles.json", encoding="utf-8"))
+# 이 글이 몇 번째 글인지로 고르므로, 바로 앞 글들과 그림체가 겹치지 않고 다시 만들어도 같다
+names = [p.stem[11:] for p in sorted((root / "_posts").glob("*.md"))]
+n = names.index(slug) if slug in names else len(names)
 for im in json.load(open(sys.argv[1], encoding="utf-8")):
-    print(f'- {im["id"]}.png : {im["prompt"]}')
+    kind = im.get("kind") or ("photo" if im["id"] == "hero" else "diagram")
+    pool = styles[kind]
+    st = next(s for s in pool if s["id"] == im["style"]) if im.get("style") else pool[n % len(pool)]
+    print(f'- {im["id"]}.png\n  그림체: {st["text"]}\n  내용: {im["prompt"]}')
 PY
-)
+) || { echo "IMAGES_INCOMPLETE (images.json 또는 그림체 오류)"; exit 1; }
 
 PROMPT="이미지 생성 도구로 아래 이미지들을 하나씩 만들고, 각 파일을 이 디렉터리($RAW)에 지정한 파일명으로 저장하세요(도구가 다른 곳에 저장하면 여기로 복사).
 
-공통 스타일: 피부과 의사가 자기 블로그에서 환자에게 설명할 때 쓰는 그림. 인물은 진료 기록 사진처럼 담백하고 사실적으로(모공과 잔주름이 보이는 자연스러운 피부, 보정 없음, 화보 느낌 없음). 도식은 의학 교과서식 깔끔한 평면 일러스트, 또렷한 색, 밝은 단색 배경. 16:9 가로.
+공통: 피부과 의사가 자기 블로그에서 환자에게 설명할 때 쓰는 그림. 16:9 가로. 이미지마다 적힌 '그림체'를 분명하게 따르세요. '내용'에 photo나 배경색이 적혀 있어도 그림체가 우선입니다. 어떤 그림체든 증상은 과장하지 않고, 해부 구조와 층의 순서는 정확하게 그립니다.
 반드시 지킬 것:
 - 인물은 완전히 가상의 성인(약 29세 이상). 유명인이나 실존 인물을 닮지 않게
 - 인물 사진의 전후 비교, 시술로 좋아진 모습 없음(도식에서 원리 두 가지를 나란히 그리는 것은 가능)

@@ -102,6 +102,18 @@ def to_yaml(obj, indent=0):
     return "\n".join(lines)
 
 
+# 읽는 사람이 할 수 있는 게 없는 '근거 부족' 문장(발행인 지시: 쓰지 않느니만 못함)
+VAGUE = (r"근거[는가도이]?\s*(?:아직|거의|매우|충분히)?\s*(?:없습|없다|없고|부족|약하|약합|찾기 어렵|충분하지)"
+         r"|(?:연구|자료|데이터)[는가도이]?\s*(?:아직|거의)?\s*(?:많지 않|부족|없습|없다|없고)"
+         r"|(?:연구|결과|의견)[는가이]?\s*엇갈|(?:아직|확실하게)\s*(?:확실하지|단정|밝혀지지|권하기 어렵)"
+         r"|확실하지 않습|단정(?:할 수|하기)|말하기(?:는|엔|에는)?\s*(?:이르|이릅|어렵)")
+
+
+def check_vague(meta, body, images):
+    text = "\n".join([meta["title"], meta["dek"], body] + [im.get("caption", "") for im in images])
+    return [f"애매한 근거 문장: “{m.group(0)}” → 빼거나 독자가 할 일로 바꾸기(STYLE_GUIDE.md)" for m in re.finditer(VAGUE, text)]
+
+
 def check_schema(meta, body):
     errs = []
     for k in ("title", "slug", "dek", "categories", "evidence_level", "evidence_summary", "trust_note", "claims", "sources", "verification"):
@@ -264,7 +276,7 @@ def main(work, dry=False):
         print(json.dumps(result, ensure_ascii=False))
         return 1
     images = load_images(work)
-    ierr = check_images(meta, body, images)
+    ierr = check_images(meta, body, images) + check_vague(meta, body, images)
     if ierr:
         result.update(outcome="invalid", errors=ierr)
         print(json.dumps(result, ensure_ascii=False))
