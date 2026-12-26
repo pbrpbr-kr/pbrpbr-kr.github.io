@@ -51,10 +51,10 @@ BLOCK = [
 ]
 # 이미지 생성 프롬프트·대체텍스트·캡션 전용 금지 요소 (프롬프트에는 화면에 '있는 것'만 쓴다)
 IMAGE_BLOCK = [
-    (r"\b(before|after|split[- ]screen|comparison|side[- ]by[- ]side)\b|전후|비교", "전후·비교 이미지"),
-    (r"\b(face|faces|portrait|person|people|woman|women|man|men|girl|boy|model|patient|selfie)\b|얼굴|인물|환자|모델", "사람·얼굴"),
+    (r"\b(before|after|comparison)\b|전후|(시술|치료)\s*(전|후)\s*(얼굴|피부|모습)|좋아진\s*(얼굴|피부|모습)", "전후 비교 이미지"),
+    (r"\b(patient|celebrity|child|children|kid|girl|boy|teen\w*|baby)\b|환자|연예인|아이\s*얼굴|어린이", "실제 환자·유명인·미성년자"),
     (r"\b(clinic|hospital|doctor|dermatologist|nurse|treatment room)\b|병원|클리닉|의사|시술실", "의료기관·의료진"),
-    (r"\b(logo|brand|label text|packaging|typography|text)\b|로고|브랜드|문구", "글자·로고·브랜드"),
+    (r"\b(logo|brand|packaging)\b|로고|브랜드", "로고·브랜드"),
     (r"\b(injecting|being injected|needle in skin)\b", "시술 장면"),
 ]
 
@@ -223,13 +223,19 @@ def check_image_compliance(images):
     return out
 
 
+def image_note(im):
+    """사람 얼굴이 나오는 그림은 가상 인물임을 함께 밝힌다."""
+    human = re.search(r"fictional", im.get("prompt", ""), flags=re.I)
+    return " · AI 생성 이미지, 실제 환자 아님" if human else " · AI 생성 이미지"
+
+
 def render_images(body, images, slug):
     by = {im["id"]: im for im in images}
     def rep(m):
         im = by.get(m.group(1))
         if not im:
             return m.group(0)
-        return f"![{im['alt']}](/assets/img/posts/{slug}/{im['id']}.jpg)\n*{im['caption']} · AI 생성 이미지*"
+        return f"![{im['alt']}](/assets/img/posts/{slug}/{im['id']}.jpg)\n*{im['caption']}{image_note(im)}*"
     return re.sub(r"\[\[img:([a-z0-9-]+)\]\]", rep, body)
 
 
@@ -281,7 +287,7 @@ def main(work, dry=False):
         "dek": meta["dek"],
         "image": f"/assets/img/posts/{meta['slug']}/hero.jpg",
         "image_alt": next(im["alt"] for im in images if im["id"] == "hero"),
-        "image_caption": next(im["caption"] for im in images if im["id"] == "hero") + " · AI 생성 이미지",
+        "image_caption": next(im["caption"] for im in images if im["id"] == "hero") + image_note(next(im for im in images if im["id"] == "hero")),
         "date": now.strftime("%Y-%m-%d %H:%M:%S +0900"),
         "categories": meta["categories"],
         "evidence_level": meta["evidence_level"],

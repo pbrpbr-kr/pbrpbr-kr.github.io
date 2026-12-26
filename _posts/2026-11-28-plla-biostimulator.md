@@ -3,8 +3,8 @@ layout: "post"
 title: "스컬트라 같은 콜라겐 주사, 왜 몇 달을 기다려야 할까?"
 dek: "채우는 주사가 아니라 내 몸의 반응을 이용하는 주사입니다"
 image: "/assets/img/posts/plla-biostimulator/hero.jpg"
-image_alt: "흰 분말이 담긴 파란 도자기 접시와 물이 든 유리병, 그 옆의 가는 실"
-image_caption: "채우는 대신, 몸이 스스로 채우게 만드는 주사 · AI 생성 이미지"
+image_alt: "팔자주름과 볼 꺼짐이 보이는 40대 후반 여성의 얼굴"
+image_caption: "볼이 전체적으로 꺼져 보일 때 고려하는 주사입니다 · AI 생성 이미지, 실제 환자 아님"
 date: "2026-11-28 08:55:22 +0900"
 categories:
   - "시술"
@@ -133,8 +133,8 @@ sources:
 
 ## 일부러 작은 염증을 만듭니다
 
-![푸른 섬유 그물 사이의 작은 구슬을 노란 실이 감싸기 시작하는 모습](/assets/img/posts/plla-biostimulator/weave.jpg)
-*입자 주변으로 콜라겐이 조금씩 쌓인다 · AI 생성 이미지*
+![PLLA 입자 주위로 세포가 모이고 콜라겐이 쌓이는 확대 그림](/assets/img/posts/plla-biostimulator/weave.jpg)
+*입자 주변으로 세포가 모여 콜라겐을 쌓습니다 · AI 생성 이미지*
 
 PLLA는 녹는 수술실에도 쓰이는, 몸에서 천천히 분해되는 성분입니다. 이걸 아주 작은 입자로 만들어서 물에 풀어 주사합니다.
 
@@ -146,8 +146,8 @@ PLLA는 녹는 수술실에도 쓰이는, 몸에서 천천히 분해되는 성�
 
 ## 필러와 비교하면 어떨까요?
 
-![놋쇠 모래시계 옆에 작은 새싹 화분이 놓인 정물](/assets/img/posts/plla-biostimulator/hourglass.jpg)
-*결과는 몇 주가 아니라 몇 달에 걸쳐 나타난다 · AI 생성 이미지*
+![필러는 서서히 줄고 PLLA는 천천히 올라가는 개념 그래프](/assets/img/posts/plla-biostimulator/hourglass.jpg)
+*늦게 나타나는 대신 오래가는 편입니다 (이해를 돕기 위한 개념도) · AI 생성 이미지*
 
 팔자주름에 PLLA와 히알루론산 필러를 비교한 임상시험이 있습니다. 3개월까지는 비슷했는데 6개월부터 PLLA가 앞서기 시작했고, 2년이 넘은 시점에도 교정이 유지된 비율이 PLLA는 약 56%, 필러는 약 25%였습니다.
 

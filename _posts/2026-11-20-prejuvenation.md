@@ -3,8 +3,8 @@ layout: "post"
 title: "20대 리프팅, 미리 받으면 정말 덜 늙을까?"
 dek: "예방 효과가 가장 잘 입증된 건 장비가 아닙니다"
 image: "/assets/img/posts/prejuvenation/hero.jpg"
-image_alt: "파란 천 위에 놓인 작은 화분 속 새싹과 모래시계"
-image_caption: "아직 오지 않은 시간을 미리 관리하려는 마음 · AI 생성 이미지"
+image_alt: "손거울을 보는 30대 초반 여성의 얼굴"
+image_caption: "아직 뚜렷한 주름은 없지만 미리 걱정되는 시기 · AI 생성 이미지, 실제 환자 아님"
 date: "2026-11-20 08:56:21 +0900"
 categories:
   - "리프팅"
@@ -111,8 +111,8 @@ sources:
 
 ## 예방 효과가 입증된 건 자외선 차단제입니다
 
-![햇빛이 드는 돌 벤치 위의 흰 도자기 병과 챙 넓은 밀짚모자, 블라인드 그림자](/assets/img/posts/prejuvenation/sun.jpg)
-*가장 오래 검증된 예방은 의외로 평범하다 · AI 생성 이미지*
+![손등에 자외선 차단제를 짜는 모습](/assets/img/posts/prejuvenation/sun.jpg)
+*가장 오래 검증된 예방은 자외선 차단제입니다 · AI 생성 이미지*
 
 너무 뻔한 답이라 실망하셨을 수도 있는데요ㅎㅎ 그런데 이게 가장 탄탄합니다.
 
@@ -130,8 +130,8 @@ sources:
 
 즉, 조일 게 없는 피부에서는 얻을 수 있는 것도 적은 거죠.
 
-![짙은 초록 책상 위의 빈 노트와 돋보기, 만년필, 흩어진 마른 잎](/assets/img/posts/prejuvenation/notes.jpg)
-*예방이라는 말 앞에서 근거를 들여다볼 때 · AI 생성 이미지*
+![UVB는 표피, UVA는 진피까지 닿는 피부 단면도](/assets/img/posts/prejuvenation/notes.jpg)
+*UVA는 진피까지 들어와 콜라겐을 상하게 합니다 · AI 생성 이미지*
 
 ## 20대라면 이렇게 하시면 됩니다
 

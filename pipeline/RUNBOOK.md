@@ -88,7 +88,7 @@ python3 collect_optional.py "<한국어 키워드1>" "<한국어 키워드2>" > 
 
 ### 지켜야 할 것 (문체와 무관하게 항상)
 - SNS에만 근거한 내용은 "SNS에서 ~라는 이야기가 많다"처럼 화제성으로만 쓰고, 효능 사실처럼 쓰지 않습니다.
-- 이미지, 전후 비교, 후기 인용, 병원·의사 이름, 가격, 예약 유도는 넣지 않습니다.
+- 전후 비교, 후기 인용, 병원·의사 이름, 가격, 예약 유도는 넣지 않습니다.
 - 재미를 위해 효과를 부풀리지 않습니다. 의료광고 금지 표현은 기사 문체에서도 똑같이 금지입니다.
 - 면책 문구는 레이아웃이 자동으로 붙입니다.
 
@@ -132,17 +132,17 @@ post.json:
    [{"id":"hero","prompt":"영문 장면 묘사","alt":"이미지를 설명하는 한국어 대체 텍스트","caption":"짧은 한국어 캡션"},
     {"id":"lab","prompt":"...","alt":"...","caption":"..."}]
    ```
-   - prompt에는 화면에 **있는 것만** 영어로 구체적으로 묘사합니다. 소재·구도·질감을 씁니다. 예: "macro photograph of translucent amber softgel capsules on wet black slate, deep ink-blue background, one hard side light, long shadows"
-   - 색은 진하고 대비가 강하게 씁니다. 배경은 어둡거나 진한 단색으로 정합니다. pastel, cream, peach, soft light 같은 말은 쓰지 않습니다.
-   - 금지 사항은 스크립트가 공통으로 붙이므로 prompt에 "no people" 같은 부정문을 쓰지 않습니다. 금지어 검사에 걸립니다.
-   - 사람, 얼굴, 피부 변화, 전후 비교, 시술 장면, 병원, 로고와 글자는 넣지 않습니다. 성분, 원료, 도구, 과학적 개념을 비유적인 정물이나 일러스트로 표현합니다.
-   - 캡션은 사실을 단정하지 않는 설명형으로 씁니다. 예: "연어 DNA에서 시작된 성분이 화장대로 옮겨 왔다". "AI 생성 이미지" 표시는 자동으로 붙습니다.
+   - 발행인의 네이버 블로그처럼 **진료실에서 설명해 주는 그림**으로 만듭니다. 저울, 모래시계 같은 비유 정물은 쓰지 않습니다.
+   - `hero`: 그 글의 고민이 바로 보이는 얼굴이나 부위 사진. prompt는 "Realistic unretouched photo: close portrait of a fictional Korean woman in her mid 40s with ..., plain light gray background"처럼 씁니다. 가상 인물 사진에는 **반드시 `fictional`을 넣습니다**(캡션에 "실제 환자 아님"이 자동으로 붙음). 증상은 과장하지 않습니다. 얼굴이 맞지 않는 성분 글은 도식이나 일상 사진으로 합니다.
+   - 본문: 해부 그림, 피부 단면도, 원리 도식. prompt는 "Clean flat medical textbook diagram on a white background: ... Short Korean labels with thin leader lines, spelled exactly: 표피, 진피"처럼 쓰고, 라벨은 5개 이하의 짧은 단어로 합니다. 본문에서 설명한 구조만 그립니다.
+   - 금지: 전후 비교, 좋아진 모습, 실제 환자·유명인, 미성년자 얼굴, 시술 장면, 병원, 로고·제품명. 금지 사항은 스크립트가 공통으로 붙이므로 prompt에 "no logo" 같은 부정문은 쓰지 않습니다. 금지어 검사에 걸립니다.
+   - 캡션은 그림이 무엇을 보여주는지 본문 말투(~습니다)로 한 문장. 본문에 없는 사실은 쓰지 않습니다. "AI 생성 이미지" 표시는 자동으로 붙습니다.
 3. 이미지를 만듭니다. 몇 분 걸리므로 timeout은 600000으로 둡니다.
    ```bash
    bash pipeline/bin/gen_images.sh pipeline/work/$RUN <slug>
    ```
    - `IMAGES_OK`가 나오면 생성된 jpg를 Read로 열어 봅니다.
-   - 금지 요소(글자·로고, 사람·얼굴, 전후 비교 느낌)가 보이면 그 이미지의 prompt를 고쳐 한 번만 다시 만듭니다. 다시 만들 때는 images.json에 그 이미지만 남겨 실행합니다.
+   - 한 장씩 확인합니다: 라벨 철자가 맞는지, 라벨 선이 맞는 구조를 가리키는지, 층의 순서와 해부가 본문과 맞는지, 금지 요소가 없는지. 틀리면 그 이미지의 prompt를 고쳐 최대 두 번 다시 만듭니다. 다시 만들 때는 images.json에 그 이미지만 남겨 실행하고, 끝나면 전체 목록으로 되돌립니다. 그래도 라벨이나 해부가 틀리면 그 그림은 뺍니다.
    - `IMAGES_INCOMPLETE`면 한 번 더 실행합니다. 그래도 실패하면 빠진 이미지는 빼고 진행합니다. hero가 없으면 빌드가 막히니, 이 경우 review로 남깁니다.
 
 ## 7. 빌드·점검·발행
